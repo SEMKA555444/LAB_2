@@ -1,0 +1,1 @@
+C:\Users\_SEM_\Desktop\ЛР2\ЗД1\rust\target\debug\task1_rust.exe: C:\Users\_SEM_\Desktop\ЛР2\ЗД1\rust\src\interactive.rs C:\Users\_SEM_\Desktop\ЛР2\ЗД1\rust\src\main.rs C:\Users\_SEM_\Desktop\ЛР2\ЗД1\rust\src\scheduler.rs C:\Users\_SEM_\Desktop\ЛР2\ЗД1\rust\src\stack.rs C:\Users\_SEM_\Desktop\ЛР2\ЗД1\rust\src\tests.rs

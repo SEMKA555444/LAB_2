@@ -1,0 +1,1 @@
+C:\Users\_SEM_\Desktop\ЛР2\ЗД4\rust\target\debug\task4_rust.exe: C:\Users\_SEM_\Desktop\ЛР2\ЗД4\rust\src\array.rs C:\Users\_SEM_\Desktop\ЛР2\ЗД4\rust\src\interactive.rs C:\Users\_SEM_\Desktop\ЛР2\ЗД4\rust\src\main.rs C:\Users\_SEM_\Desktop\ЛР2\ЗД4\rust\src\matcher.rs C:\Users\_SEM_\Desktop\ЛР2\ЗД4\rust\src\tests.rs
